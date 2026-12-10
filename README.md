@@ -66,9 +66,7 @@ avaliação.
 
 Para manter a rastreabilidade, os estudos estão separados conforme a
 forma como foram identificados. A classificação abaixo registra as
-informações fornecidas durante a elaboração do trabalho; ela não
-substitui a conferência dos registros exportados da Scopus.
-
+informações fornecidas durante a elaboração do trabalho;
 ### 4.1 Estudos inicialmente identificados na pesquisa exploratória e que também retornaram na busca formal
 
 1.  **On the Diffusion of Test Smells in LLM-Generated Unit Tests**
